@@ -1,4 +1,4 @@
 Welcome to the CodeLabs-IoTDev wiki!
 
 
-Azure Account on Cars + @build16.onmicrosoft.com
+Azure Account on Card + @build16.onmicrosoft.com
